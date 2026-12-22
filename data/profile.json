@@ -1,0 +1,72 @@
+{
+  "login": "neuraaak",
+  "tagline": "I build open source tools and libraries, from PHP & Python backends to TypeScript interfaces.",
+  "role": "Full-stack developer",
+  "featured": [
+    {
+      "repo": "WOMM",
+      "kind": "CLI"
+    },
+    {
+      "repo": "Flash-Excel",
+      "kind": "Desktop tool"
+    },
+    {
+      "repo": "Better-Civ",
+      "kind": "Web app"
+    },
+    {
+      "repo": "ezai-marketplace",
+      "kind": "AI skills"
+    }
+  ],
+  "stack": [
+    {
+      "title": "Backend",
+      "items": [
+        [
+          "php",
+          "PHP"
+        ],
+        [
+          "laravel",
+          "Laravel"
+        ],
+        [
+          "python",
+          "Python"
+        ]
+      ]
+    },
+    {
+      "title": "Frontend",
+      "items": [
+        [
+          "typescript",
+          "TypeScript"
+        ],
+        [
+          "javascript",
+          "JavaScript"
+        ],
+        [
+          "vue",
+          "Vue.js"
+        ]
+      ]
+    },
+    {
+      "title": "Desktop & scripts",
+      "items": [
+        [
+          "python",
+          "PySide6"
+        ],
+        [
+          "powershell",
+          "PowerShell"
+        ]
+      ]
+    }
+  ]
+}
