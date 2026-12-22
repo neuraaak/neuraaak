@@ -1,0 +1,56 @@
+name: Refresh profile images
+
+# Redraws the SVG images from the public GitHub API and commits them when they
+# changed. On a pull request, only checks that the images can be drawn.
+
+on:
+  schedule:
+    - cron: "17 4 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["scripts/**", "data/profile.json"]
+  pull_request:
+    paths: ["scripts/**", "data/**", ".github/workflows/refresh.yml"]
+
+permissions: {}
+
+concurrency:
+  group: refresh-${{ github.ref }}
+
+jobs:
+  check:
+    name: Check
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: python3 scripts/build.py
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+
+  refresh:
+    name: Refresh
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - run: python3 scripts/build.py
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - name: Commit changed images
+        run: |
+          git add assets data/repos.json
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: refresh profile images"
+          git push

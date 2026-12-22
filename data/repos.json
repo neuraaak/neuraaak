@@ -1,0 +1,100 @@
+[
+  {
+    "name": "ezqt-app",
+    "description": "A clean, production-ready desktop application boilerplate powered by PySide / Qt and ezqt helpers.",
+    "language": "Python",
+    "pushed_at": "2026-12-22T22:18:51Z",
+    "release": null
+  },
+  {
+    "name": "ezqt-widgets",
+    "description": "A collection of modern, reusable custom widgets and UI components for Python PySide / Qt applications.",
+    "language": "Python",
+    "pushed_at": "2026-12-22T21:44:01Z",
+    "release": null
+  },
+  {
+    "name": "ezplog",
+    "description": "A modern, zero-boilerplate Python logging library featuring lazy proxies for libraries and unified intercept handlers for apps.",
+    "language": "Python",
+    "pushed_at": "2026-12-22T20:55:46Z",
+    "release": null
+  },
+  {
+    "name": "eztuf",
+    "description": "Secure, automated Python app updates built on The Update Framework (python-tuf 7), with binary patches and repository tooling. A maintained fork of tufup.",
+    "language": "Python",
+    "pushed_at": "2026-12-22T20:52:41Z",
+    "release": null
+  },
+  {
+    "name": "ezxl",
+    "description": "A Python toolkit for Excel: fast reads with Polars, clean writes, and live Excel automation on Windows.",
+    "language": "Python",
+    "pushed_at": "2026-12-22T20:51:07Z",
+    "release": null
+  },
+  {
+    "name": "ezcompiler",
+    "description": "A unified Python build tool orchestrating Nuitka, PyInstaller, and cx_Freeze into a single, clean API.",
+    "language": "Python",
+    "pushed_at": "2026-12-22T20:27:32Z",
+    "release": null
+  },
+  {
+    "name": "Better-Civ",
+    "description": "A modern web companion and tier-list viewer for Civilization V, VI, and VII, helping players analyze, compare, and pick civs efficiently.",
+    "language": "TypeScript",
+    "pushed_at": "2026-12-22T09:40:12Z",
+    "release": null
+  },
+  {
+    "name": "WOMM",
+    "description": "A CLI tool that eliminates environment setup issues by automatically provisioning Python and JavaScript dev environments.",
+    "language": "Python",
+    "pushed_at": "2026-12-21T20:13:46Z",
+    "release": null
+  },
+  {
+    "name": "Flash-Excel",
+    "description": "A fast and intuitive Python tool for high-performance Excel file manipulation and spreadsheet automation.",
+    "language": "Python",
+    "pushed_at": "2026-12-19T23:53:02Z",
+    "release": "v1.7.2"
+  },
+  {
+    "name": "The-Trading-Framework",
+    "description": "A quantitative trading research framework for building, backtesting and analyzing strategies, first applied to XAU/USD.",
+    "language": "Python",
+    "pushed_at": "2026-12-19T15:23:02Z",
+    "release": null
+  },
+  {
+    "name": "ezai-marketplace",
+    "description": "A centralized marketplace and registry for modular AI skills and extensions, featuring a clean manifest-driven architecture.",
+    "language": "TypeScript",
+    "pushed_at": "2026-12-18T06:23:17Z",
+    "release": null
+  },
+  {
+    "name": "agents",
+    "description": "Personal AI-agent instructions written once and installed for Claude Code, Gemini CLI, Codex, Mistral Vibe and Kimi Code.",
+    "language": "JavaScript",
+    "pushed_at": "2026-12-08T10:27:55Z",
+    "release": "v1.2.0"
+  },
+  {
+    "name": "PS5-Core",
+    "description": "A core PowerShell module providing essential utility functions and helpers for clean Windows automation.",
+    "language": "PowerShell",
+    "pushed_at": "2026-12-06T22:52:35Z",
+    "release": "v1.2.0"
+  },
+  {
+    "name": "PS7-Core",
+    "description": "A modern PowerShell 7 (pwsh) core framework providing essential utility functions and automation building blocks.",
+    "language": "PowerShell",
+    "pushed_at": "2026-12-06T22:51:06Z",
+    "release": "v1.4.0"
+  }
+]
