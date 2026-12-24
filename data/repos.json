@@ -1,17 +1,31 @@
 [
   {
+    "name": "ezcompiler",
+    "description": "A unified Python build tool orchestrating Nuitka, PyInstaller, and cx_Freeze into a single, clean API.",
+    "language": "Python",
+    "pushed_at": "2026-12-23T23:58:37Z",
+    "release": null
+  },
+  {
     "name": "PS5-Core",
     "description": "A core PowerShell module providing essential utility functions and helpers for clean Windows automation.",
     "language": "PowerShell",
-    "pushed_at": "2026-12-22T23:47:15Z",
-    "release": "v1.2.1"
+    "pushed_at": "2026-12-23T21:55:17Z",
+    "release": "v1.2.2"
+  },
+  {
+    "name": "PS-Python-Utilities",
+    "description": "",
+    "language": "PowerShell",
+    "pushed_at": "2026-12-23T21:52:24Z",
+    "release": "v0.1.1"
   },
   {
     "name": "PS7-Core",
     "description": "A modern PowerShell 7 (pwsh) core framework providing essential utility functions and automation building blocks.",
     "language": "PowerShell",
-    "pushed_at": "2026-12-22T23:43:37Z",
-    "release": "v1.4.1"
+    "pushed_at": "2026-12-23T21:50:15Z",
+    "release": "v1.4.2"
   },
   {
     "name": "ezqt-app",
@@ -46,13 +60,6 @@
     "description": "A Python toolkit for Excel: fast reads with Polars, clean writes, and live Excel automation on Windows.",
     "language": "Python",
     "pushed_at": "2026-12-22T20:51:07Z",
-    "release": null
-  },
-  {
-    "name": "ezcompiler",
-    "description": "A unified Python build tool orchestrating Nuitka, PyInstaller, and cx_Freeze into a single, clean API.",
-    "language": "Python",
-    "pushed_at": "2026-12-22T20:27:32Z",
     "release": null
   },
   {
