@@ -1,16 +1,16 @@
 [
   {
+    "name": "Better-Civ",
+    "description": "A modern web companion and tier-list viewer for Civilization V, VI, and VII, helping players analyze, compare, and pick civs efficiently.",
+    "language": "TypeScript",
+    "pushed_at": "2026-12-26T08:13:34Z",
+    "release": null
+  },
+  {
     "name": "ezai-marketplace",
     "description": "A centralized marketplace and registry for modular AI skills and extensions, featuring a clean manifest-driven architecture.",
     "language": "TypeScript",
     "pushed_at": "2026-12-25T09:14:55Z",
-    "release": null
-  },
-  {
-    "name": "Better-Civ",
-    "description": "A modern web companion and tier-list viewer for Civilization V, VI, and VII, helping players analyze, compare, and pick civs efficiently.",
-    "language": "TypeScript",
-    "pushed_at": "2026-12-24T13:59:41Z",
     "release": null
   },
   {
