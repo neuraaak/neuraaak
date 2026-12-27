@@ -3,7 +3,14 @@
     "name": "Better-Civ",
     "description": "A modern web companion and tier-list viewer for Civilization V, VI, and VII, helping players analyze, compare, and pick civs efficiently.",
     "language": "TypeScript",
-    "pushed_at": "2026-12-26T08:13:34Z",
+    "pushed_at": "2026-12-27T07:02:31Z",
+    "release": null
+  },
+  {
+    "name": "The-Trading-Framework",
+    "description": "A quantitative trading research framework for building, backtesting and analyzing strategies, first applied to XAU/USD.",
+    "language": "Python",
+    "pushed_at": "2026-12-26T15:22:59Z",
     "release": null
   },
   {
@@ -89,13 +96,6 @@
     "language": "Python",
     "pushed_at": "2026-12-19T23:53:02Z",
     "release": "v1.7.2"
-  },
-  {
-    "name": "The-Trading-Framework",
-    "description": "A quantitative trading research framework for building, backtesting and analyzing strategies, first applied to XAU/USD.",
-    "language": "Python",
-    "pushed_at": "2026-12-19T15:23:02Z",
-    "release": null
   },
   {
     "name": "agents",
