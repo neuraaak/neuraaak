@@ -3,7 +3,14 @@
     "name": "Better-Civ",
     "description": "A modern web companion and tier-list viewer for Civilization V, VI, and VII, helping players analyze, compare, and pick civs efficiently.",
     "language": "TypeScript",
-    "pushed_at": "2026-12-27T07:02:31Z",
+    "pushed_at": "2026-12-28T11:36:18Z",
+    "release": null
+  },
+  {
+    "name": "eztuf",
+    "description": "Secure, automated Python app updates built on The Update Framework (python-tuf 7), with binary patches and repository tooling. A maintained fork of tufup.",
+    "language": "Python",
+    "pushed_at": "2026-12-28T02:36:56Z",
     "release": null
   },
   {
@@ -67,13 +74,6 @@
     "description": "A modern, zero-boilerplate Python logging library featuring lazy proxies for libraries and unified intercept handlers for apps.",
     "language": "Python",
     "pushed_at": "2026-12-22T20:55:46Z",
-    "release": null
-  },
-  {
-    "name": "eztuf",
-    "description": "Secure, automated Python app updates built on The Update Framework (python-tuf 7), with binary patches and repository tooling. A maintained fork of tufup.",
-    "language": "Python",
-    "pushed_at": "2026-12-22T20:52:41Z",
     "release": null
   },
   {
