@@ -3,8 +3,8 @@
     "name": "Better-Civ",
     "description": "A modern web companion and tier-list viewer for Civilization V, VI, and VII, helping players analyze, compare, and pick civs efficiently.",
     "language": "TypeScript",
-    "pushed_at": "2026-12-29T11:35:43Z",
-    "release": null
+    "pushed_at": "2026-12-30T01:47:08Z",
+    "release": "v2.7.0"
   },
   {
     "name": "eztuf",
@@ -43,7 +43,7 @@
   },
   {
     "name": "PS-Python-Utilities",
-    "description": "",
+    "description": "A PowerShell module for managing Python projects on Windows: project detection, virtual environments, and parallel builds, with uv or pip.",
     "language": "PowerShell",
     "pushed_at": "2026-12-23T21:52:24Z",
     "release": "v0.1.1"
