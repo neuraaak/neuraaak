@@ -1,31 +1,80 @@
 [
   {
-    "name": "Better-Civ",
-    "description": "A modern web companion and tier-list viewer for Civilization V, VI, and VII, helping players analyze, compare, and pick civs efficiently.",
+    "name": "tucana",
+    "description": "Tucana - A Hydrui fork",
     "language": "TypeScript",
-    "pushed_at": "2026-12-31T12:04:47Z",
-    "release": "v2.7.0"
+    "pushed_at": "2027-01-01T12:01:34Z",
+    "release": "v1.6.0"
   },
   {
-    "name": "Flash-Excel",
-    "description": "A fast and intuitive Python tool for high-performance Excel file manipulation and spreadsheet automation.",
+    "name": "ezqt-app",
+    "description": "A clean, production-ready desktop application boilerplate powered by PySide / Qt and ezqt helpers.",
     "language": "Python",
-    "pushed_at": "2026-12-31T03:37:41Z",
-    "release": "v1.8.0"
+    "pushed_at": "2027-01-01T11:55:02Z",
+    "release": null
   },
   {
-    "name": "ezcompiler",
-    "description": "A unified Python build tool orchestrating Nuitka, PyInstaller, and cx_Freeze into a single, clean API.",
+    "name": "ezqt-widgets",
+    "description": "A collection of modern, reusable custom widgets and UI components for Python PySide / Qt applications.",
     "language": "Python",
-    "pushed_at": "2026-12-31T00:42:52Z",
+    "pushed_at": "2027-01-01T11:51:15Z",
     "release": null
   },
   {
     "name": "eztuf",
     "description": "Secure, automated Python app updates built on The Update Framework (python-tuf 7), with binary patches and repository tooling. A maintained fork of tufup.",
     "language": "Python",
-    "pushed_at": "2026-12-30T23:33:49Z",
+    "pushed_at": "2027-01-01T11:35:04Z",
     "release": null
+  },
+  {
+    "name": "ezcompiler",
+    "description": "A unified Python build tool orchestrating Nuitka, PyInstaller, and cx_Freeze into a single, clean API.",
+    "language": "Python",
+    "pushed_at": "2027-01-01T11:32:10Z",
+    "release": null
+  },
+  {
+    "name": "ezxl",
+    "description": "A Python toolkit for Excel: fast reads with Polars, clean writes, and live Excel automation on Windows.",
+    "language": "Python",
+    "pushed_at": "2027-01-01T11:29:17Z",
+    "release": null
+  },
+  {
+    "name": "ezplog",
+    "description": "A modern, zero-boilerplate Python logging library featuring lazy proxies for libraries and unified intercept handlers for apps.",
+    "language": "Python",
+    "pushed_at": "2027-01-01T10:30:41Z",
+    "release": null
+  },
+  {
+    "name": "ezai-marketplace",
+    "description": "A centralized marketplace and registry for modular AI skills and extensions, featuring a clean manifest-driven architecture.",
+    "language": "TypeScript",
+    "pushed_at": "2027-01-01T09:49:05Z",
+    "release": null
+  },
+  {
+    "name": "Better-Civ",
+    "description": "A modern web companion and tier-list viewer for Civilization V, VI, and VII, helping players analyze, compare, and pick civs efficiently.",
+    "language": "TypeScript",
+    "pushed_at": "2026-12-31T18:10:01Z",
+    "release": "v2.7.0"
+  },
+  {
+    "name": "Flash-Excel",
+    "description": "A fast and intuitive Python tool for high-performance Excel file manipulation and spreadsheet automation.",
+    "language": "Python",
+    "pushed_at": "2026-12-31T17:56:08Z",
+    "release": "v1.8.0"
+  },
+  {
+    "name": "agents",
+    "description": "Personal AI-agent instructions written once and installed for Claude Code, Gemini CLI, Codex, Mistral Vibe and Kimi Code.",
+    "language": "JavaScript",
+    "pushed_at": "2026-12-31T16:19:42Z",
+    "release": "v1.2.0"
   },
   {
     "name": "WOMM",
@@ -35,38 +84,10 @@
     "release": null
   },
   {
-    "name": "ezqt-widgets",
-    "description": "A collection of modern, reusable custom widgets and UI components for Python PySide / Qt applications.",
-    "language": "Python",
-    "pushed_at": "2026-12-30T18:40:23Z",
-    "release": null
-  },
-  {
-    "name": "ezqt-app",
-    "description": "A clean, production-ready desktop application boilerplate powered by PySide / Qt and ezqt helpers.",
-    "language": "Python",
-    "pushed_at": "2026-12-30T18:39:53Z",
-    "release": null
-  },
-  {
-    "name": "ezplog",
-    "description": "A modern, zero-boilerplate Python logging library featuring lazy proxies for libraries and unified intercept handlers for apps.",
-    "language": "Python",
-    "pushed_at": "2026-12-30T18:28:36Z",
-    "release": null
-  },
-  {
     "name": "The-Trading-Framework",
     "description": "A quantitative trading research framework for building, backtesting and analyzing strategies, first applied to XAU/USD.",
     "language": "Python",
     "pushed_at": "2026-12-26T15:22:59Z",
-    "release": null
-  },
-  {
-    "name": "ezai-marketplace",
-    "description": "A centralized marketplace and registry for modular AI skills and extensions, featuring a clean manifest-driven architecture.",
-    "language": "TypeScript",
-    "pushed_at": "2026-12-25T09:14:55Z",
     "release": null
   },
   {
@@ -89,19 +110,5 @@
     "language": "PowerShell",
     "pushed_at": "2026-12-23T21:50:15Z",
     "release": "v1.4.2"
-  },
-  {
-    "name": "ezxl",
-    "description": "A Python toolkit for Excel: fast reads with Polars, clean writes, and live Excel automation on Windows.",
-    "language": "Python",
-    "pushed_at": "2026-12-22T20:51:07Z",
-    "release": null
-  },
-  {
-    "name": "agents",
-    "description": "Personal AI-agent instructions written once and installed for Claude Code, Gemini CLI, Codex, Mistral Vibe and Kimi Code.",
-    "language": "JavaScript",
-    "pushed_at": "2026-12-08T10:27:55Z",
-    "release": "v1.2.0"
   }
 ]
